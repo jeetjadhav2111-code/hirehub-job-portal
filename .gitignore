@@ -1,0 +1,37 @@
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# Java / Spring Boot
+target/
+*.class
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# React / Node.js
+node_modules/
+dist/
+.vite/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Private utility classes
+hirehub-backend/src/main/java/com/hirehub/hirehub_backend/PasswordGenerator.java
+hirehub-backend/src/main/java/com/hirehub/hirehub_backend/SecretGenerator.java
+hirehub-backend/src/main/java/com/hirehub/hirehub_backend/auth/util/AdminPasswordResetTool.java
+hirehub-backend/src/main/java/com/hirehub/hirehub_backend/auth/util/PasswordHashGenerator.java
+
+# Uploaded resumes and documents
+hirehub-backend/uploads/
